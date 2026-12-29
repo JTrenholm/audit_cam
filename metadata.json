@@ -1,0 +1,6 @@
+{
+  "name": "ChronoLens",
+  "description": "An offline-first monochrome camera instrument that reveals motion, time lag, slit-scan spacetime ribbons, and stroboscopic rhythms.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
